@@ -9,14 +9,12 @@ Database = Default vector/embeddings for PortgreSQL with pgvector. User construc
 
 11112025 Documents files updated 
 
-12132025 Coming Soon!
+12202025 Updated Documents, New features listed below
 
-Updated Documents
-
-New features in the works...
-
-Added User Login
-Loadout Profiles
-New Start to setup up All framework, new user friendly Interface.
+Added User Load-out Profiles include - Save, edit, and apply on new Launch menu; 
+Toggle for conversation saving (ensure .env is created with save path defined for conversation saves)
+Data clear and inject tab, 
+New user friendly Interface.
 Side Bar displays SQL and LM
-Save, edit, and apply on new SQL/LM TAB; conversation saving for easy export (ensure .env is created with save path defined for conversation saves)..toggle modr in the future; 
+
+
