@@ -1,10 +1,10 @@
-### Patch Notes: MM DD YEAR format.
+### Patch Notes: MMDDYEAR format.
 
 
 11102025 Launch to GitHub
 AI Hybrid RAG (Open Source) 
 AI = API or local 
-Database = Default vector/embeddings for PortgreSQL with pgvector. User constructed 
+Database = Default vector/embeddings for PortgreSQL with pgvector.
 
 
 11112025 Documents files updated 
